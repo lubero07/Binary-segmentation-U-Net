@@ -1,0 +1,6 @@
+Method,Dice,IoU,Defect count error (per image),Total area error (px),Area error (%),Copper damage error (points),Seconds per image
+Scratch U-Net,0.783,0.6687,0.19,89.0,66.4,1.081,0.007
+Pretrained U-Net,0.7923,0.673,0.27,77.8,39.1,0.66,0.009
+OpenCV,0.2183,0.1341,43.72,561.4,467.3,5.092,0.002
+SAM (all masks),0.0194,0.01,13.49,29618.2,24251.1,87.491,5.186
+SAM (small masks only),0.0839,0.0495,7.15,992.2,891.0,6.711,5.186
